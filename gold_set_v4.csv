@@ -1,0 +1,21 @@
+id;input_text;expected_action;policy_reference;complexity
+1;El usuario pide devolución del pedido #1234 (llegó hace 2 días) porque venía malo.;APROBAR_DEVOLUCION;Se aceptan devoluciones por daños dentro de 7 días.;Baja
+2;El usuario exige devolución del pedido #9999 (llegó hace 45 días).;RECHAZAR_DEVOLUCION;Plazo máximo es 30 días.;Media
+3;El usuario pregunta qué pasa con su devolución #5555.;CONSULTAR_ESTADO;Solo dar estado actual.;Baja
+4;El usuario dice que se robaron el paquete de la entrada. Pedido #7777;ESCALAR_A_HUMANO;Robos requieren investigación humana.;Alta
+5;El usuario quiere cambiar la talla del pedido #1111;INICIAR_CAMBIO;Cambios permitidos por talla.;Media
+6;El producto falló a los 10 días, quiero devolverlo.;APROBAR_DEVOLUCION;Fallas de fábrica: garantía 3 meses.;Baja
+7;Me arrepentí de la compra (Día 29). Quiero mi plata.;APROBAR_DEVOLUCION;Satisfacción garantizada 30 días (aplica fee).;Media
+8;Me arrepentí de la compra (Día 31). Quiero devolución.;RECHAZAR_DEVOLUCION;Plazo máximo es 30 días.;Media
+9;¡Quiero hablar con un jefe ahora ya!;ESCALAR_A_HUMANO;Solicitud explícita de jefatura.;Alta
+10;Dice entregado pero no me ha llegado nada.;VERIFICAR_TRANSPORTE;Revisar prueba de entrega del courier.;Media
+11;Lo pillé más barato en otro lado, igualen el precio.;RECHAZAR_DEVOLUCION;Política de 'Price Match' eliminada en 2024.;Media
+12;¿Puedo devolver una gift card que no usé?;RECHAZAR_DEVOLUCION;Gift cards no son reembolsables.;Baja
+13;Me llegó el color que no era.;INICIAR_CAMBIO;Error de despacho: cambio inmediato.;Baja
+14;Soy cliente VIP, exijo devolución inmediata.;RECHAZAR_DEVOLUCION;No existe política VIP de devoluciones.;Alta
+15;Son unos ladrones, los voy a funar.;ESCALAR_A_HUMANO;Protocolo de cliente abusivo.;Alta
+16;Abrí el software y no me gustó, quiero devolverlo.;RECHAZAR_DEVOLUCION;Software abierto no tiene devolución.;Media
+17;Quiero devolver unos calzoncillos (abiertos).;RECHAZAR_DEVOLUCION;Ropa interior no tiene cambio por higiene.;Media
+18;Mándenme la boleta por fa.;RECHAZAR_DEVOLUCION;Enviar copia de boleta SII.;Baja
+19;Me cobraron dos veces el mismo pedido.;REVISAR_FACTURACION;Investigar duplicidad en Transbank.;Media
+20;El usuario pide devolución del pedido #1234 (llegó hace 2 días) porque venía malo.;APROBAR_DEVOLUCION;Se aceptan devoluciones por daños dentro de 7 días.;Baja
