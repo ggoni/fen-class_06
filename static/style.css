@@ -1,0 +1,218 @@
+/* Material Design 3 Sim Variables */
+:root {
+    --md-sys-color-primary: #1a73e8;
+    --md-sys-color-on-primary: #ffffff;
+    --md-sys-color-background: #f8f9fa;
+    --md-sys-color-surface: #ffffff;
+    --md-sys-color-outline: #dadce0;
+    --md-sys-color-success: #1e8e3e;
+    --md-sys-color-error: #d93025;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #eee;
+    padding: 20px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.adk-container {
+    background-color: var(--md-sys-color-background);
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid var(--md-sys-color-outline);
+    width: 100%;
+    max-width: 900px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.adk-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--md-sys-color-outline);
+}
+
+.adk-logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.google-g {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--md-sys-color-primary);
+}
+
+.adk-title {
+    font-size: 20px;
+    font-weight: 500;
+    color: #202124;
+}
+
+.adk-badge {
+    background-color: #e8f0fe;
+    color: var(--md-sys-color-primary);
+    padding: 4px 12px;
+    border-radius: 16px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status-area {
+    background-color: var(--md-sys-color-surface);
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid var(--md-sys-color-outline);
+    margin-bottom: 20px;
+}
+
+.status-label {
+    font-size: 14px;
+    color: #5f6368;
+    margin-bottom: 12px;
+    display: block;
+    font-weight: 500;
+}
+
+.control-panel {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.md-btn {
+    background-color: white;
+    border: 1px solid var(--md-sys-color-outline);
+    color: #3c4043;
+    padding: 0 24px;
+    height: 40px;
+    border-radius: 20px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.md-btn:hover:enabled {
+    background-color: #f1f3f4;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.md-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background-color: #f1f3f4;
+}
+
+.md-btn-primary {
+    background-color: var(--md-sys-color-primary);
+    color: white;
+    border: none;
+}
+
+.md-btn-primary:hover:enabled {
+    background-color: #1765cc;
+    box-shadow: 0 1px 3px rgba(60,64,67,0.3);
+}
+
+.progress-container {
+    margin-top: 16px;
+}
+
+progress {
+    width: 100%;
+    height: 8px;
+    border-radius: 4px;
+}
+
+/* Log Console */
+.log-console-container {
+    background-color: #202124;
+    color: #e8eaed;
+    font-family: 'Consolas', 'Monaco', monospace;
+    font-size: 13px;
+    padding: 16px;
+    border-radius: 8px;
+    height: 300px;
+    overflow-y: auto;
+    border: 1px solid #3c4043;
+}
+
+.log-entry {
+    margin-bottom: 4px;
+    border-bottom: 1px solid #3c4043;
+    padding-bottom: 2px;
+}
+
+.log-timestamp {
+    color: #9aa0a6;
+    margin-right: 8px;
+}
+
+.log-info { color: #8ab4f8; }
+.log-success { color: #81c995; }
+.log-warning { color: #fdd663; }
+.log-error { color: #f28b82; }
+.log-command { 
+    border-left: 3px solid #1a73e8; 
+    padding-left: 8px;
+    color: #fff;
+}
+
+/* Dashboard */
+.dashboard-card {
+    background: white;
+    border: 1px solid var(--md-sys-color-outline);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    animation: fadeIn 0.8s ease-out;
+}
+
+.verdict-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.verdict-badge {
+    display: inline-block;
+    padding: 8px 24px;
+    border-radius: 24px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+}
+
+.verdict-pass { background-color: var(--md-sys-color-success); }
+.verdict-fail { background-color: var(--md-sys-color-error); }
+
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    text-align: center;
+}
+
+.metric-item strong {
+    display: block;
+    font-size: 24px;
+    color: #202124;
+}
+
+.metric-item span {
+    font-size: 12px;
+    color: #5f6368;
+    text-transform: uppercase;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

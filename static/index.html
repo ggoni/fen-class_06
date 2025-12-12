@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google ADK Simulator 2025</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="adk-container">
+        <!-- Header -->
+        <div class="adk-header">
+            <div class="adk-logo-area">
+                <span class="google-g">G</span>
+                <span class="adk-title">Agent Development Kit (ADK)</span>
+            </div>
+            <span class="adk-badge">PREVIEW 2025</span>
+        </div>
+
+        <!-- Status & Operations Console -->
+        <div class="status-area">
+            <span class="status-label">Consola de Operaciones</span>
+            
+            <div class="control-panel">
+                <button id="btn-load" class="md-btn">📥 Cargar Golden Dataset</button>
+                <button id="btn-config" class="md-btn" disabled>⚙️ Configurar Juez IA</button>
+                <button id="btn-run" class="md-btn" disabled>▶️ EJECUTAR AUDITORÍA</button>
+            </div>
+
+            <div class="progress-container" style="display: none;">
+                <label>Progreso de Auditoría:</label>
+                <progress id="audit-progress" value="0" max="100"></progress>
+            </div>
+        </div>
+
+        <!-- Log Console -->
+        <div class="log-console-container" id="log-console">
+            <!-- Logs will appear here -->
+            <div class="log-entry log-info">
+                <span class="log-timestamp">[SYSTEM]</span>
+                <span>Sistema ADK inicializado. Esperando entrada de usuario...</span>
+            </div>
+        </div>
+
+        <!-- Dashboard (Hidden by default) -->
+        <div id="dashboard-area" style="display: none;">
+            <!-- Injected by JS -->
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
